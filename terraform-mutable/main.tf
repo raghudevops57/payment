@@ -7,5 +7,6 @@ module "payment" {
   COMPONENT             = "payment"
   APP_PORT              = 8080
   LB_RULE_PRIORITY      = 102
+  BACKEND               = true
 }
 
