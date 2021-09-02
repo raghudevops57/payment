@@ -6,5 +6,6 @@ module "payment" {
   ENV                   = var.ENV
   COMPONENT             = "payment"
   APP_PORT              = 8080
+  LB_RULE_PRIORITY      = 102
 }
 
