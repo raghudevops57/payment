@@ -25,7 +25,7 @@ CART = os.getenv('CART_HOST', 'cart')
 CART_PORT = os.getenv('CART_PORT', 8080)
 USER = os.getenv('USER_HOST', 'user')
 USER_PORT = os.getenv('USER_PORT', 8080)
-PAYMENT_GATEWAY = os.getenv('PAYMENT_GATEWAY', 'http://localhost:8080/health')
+PAYMENT_GATEWAY = os.getenv('PAYMENT_GATEWAY', 'https://google.com')
 
 # Prometheus
 PromMetrics = {}
@@ -93,7 +93,7 @@ def pay(id):
     except requests.exceptions.RequestException as err:
         app.logger.error(err)
         return str(err), 500
-    if req.status_code != 200:
+    if req.status_code > 499:
         return 'payment error', req.status_code
 
     # Prometheus
