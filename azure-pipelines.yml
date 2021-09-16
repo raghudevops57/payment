@@ -13,7 +13,7 @@ resources:
       name: azure-pipeline-templates
 
 variables:
-  COMPONENT: "frontend"
+  COMPONENT: "payment"
 
 stages:
   - template: python.yml@templates
