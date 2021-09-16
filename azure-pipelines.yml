@@ -1,0 +1,19 @@
+trigger:
+#  branches:
+#    include: ["*"]
+  tags:
+    include: ["*"]
+
+pool: AWS
+
+resources:
+  repositories:
+    - repository: templates
+      type: git
+      name: azure-pipeline-templates
+
+variables:
+  COMPONENT: "frontend"
+
+stages:
+  - template: python.yml@templates
