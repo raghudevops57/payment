@@ -4,8 +4,7 @@ trigger:
   tags:
     include: ["*"]
 
-pool:
-  vmImage: 'ubuntu-latest'
+pool: AWS
 
 resources:
   repositories:
