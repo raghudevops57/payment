@@ -1,7 +1,8 @@
 ENV                     = "prod"
 INSTANCE_TYPE           = "t3.micro"
-SPOT_INSTANCE_COUNT     = 2
-OD_INSTANCE_COUNT       = 0
-## OD stands for On-DEmand
+CAPACITY                = 2
+CAP_MIN                 = 2
+CAP_MAX                 = 2
+
 
 
