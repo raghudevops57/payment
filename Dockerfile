@@ -1,6 +1,6 @@
 FROM          python:3
 RUN           mkdir /app
-RUN           useradd -d /app -g 2000 roboshop
+RUN           useradd -d /app -u 2000 roboshop
 RUN           chown roboshop:roboshop -R /app
 USER          roboshop
 WORKDIR       /app
