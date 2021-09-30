@@ -4,7 +4,7 @@ RUN           useradd -d /app -u 2000 roboshop
 RUN           chown roboshop:roboshop -R /app
 #USER          roboshop
 WORKDIR       /app
-COPY          payment-docker.ini .
+COPY          payment-docker.ini payment.ini
 COPY          payment.py .
 COPY          rabbitmq.py .
 COPY          requirements.txt .
