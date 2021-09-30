@@ -9,4 +9,4 @@ COPY          payment.py .
 COPY          rabbitmq.py .
 COPY          requirements.txt .
 RUN           pip3 install -r requirements.txt
-CMD           ["uwsgi", "--ini", "payment.ini"]
+CMD           ["/usr/local/bin/uwsgi", "--ini", "payment.ini"]
