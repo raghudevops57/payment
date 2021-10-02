@@ -9,13 +9,13 @@ service:
   type: ClusterIP
   port: 8080
 
-resources: {}
-  # limits:
-  #   cpu: 100m
-  #   memory: 128Mi
-  # requests:
-  #   cpu: 100m
-  #   memory: 128Mi
+resources:
+   limits:
+     cpu: 300m
+     memory: 512Mi
+   requests:
+     cpu: 300m
+     memory: 512Mi
 
 
 ##### Not used for our requirement
